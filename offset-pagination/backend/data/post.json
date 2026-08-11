@@ -1,0 +1,402 @@
+[
+  {
+    "id": "blog001",
+    "title": "Getting Started with React.js",
+    "author": "Vishal Sharma",
+    "category": "Frontend",
+    "description": "Learn the fundamentals of React.js including components, props, state, and hooks.",
+    "createdAt": "2026-06-01T10:30:00.000Z"
+  },
+  {
+    "id": "blog002",
+    "title": "Understanding JavaScript Closures",
+    "author": "Aarav Singh",
+    "category": "JavaScript",
+    "description": "Explore JavaScript closures and understand how lexical scope works with practical examples.",
+    "createdAt": "2026-06-02T11:15:00.000Z"
+  },
+  {
+    "id": "blog003",
+    "title": "Building REST APIs with Express",
+    "author": "Priya Kapoor",
+    "category": "Backend",
+    "description": "Learn how to create scalable REST APIs using Node.js and Express.",
+    "createdAt": "2026-06-03T09:45:00.000Z"
+  },
+  {
+    "id": "blog004",
+    "title": "MongoDB Basics for Beginners",
+    "author": "Rahul Verma",
+    "category": "Database",
+    "description": "Understand MongoDB databases, collections, documents, queries, and CRUD operations.",
+    "createdAt": "2026-06-04T14:20:00.000Z"
+  },
+  {
+    "id": "blog005",
+    "title": "Introduction to TypeScript",
+    "author": "Ananya Mehta",
+    "category": "TypeScript",
+    "description": "Learn why TypeScript is useful and how static typing improves JavaScript applications.",
+    "createdAt": "2026-06-05T12:10:00.000Z"
+  },
+  {
+    "id": "blog006",
+    "title": "Mastering Git and GitHub",
+    "author": "Rohan Malhotra",
+    "category": "Tools",
+    "description": "Learn essential Git commands, branching, merging, and collaborative workflows.",
+    "createdAt": "2026-06-06T16:30:00.000Z"
+  },
+  {
+    "id": "blog007",
+    "title": "Understanding Async Await",
+    "author": "Neha Sharma",
+    "category": "JavaScript",
+    "description": "Understand asynchronous programming using promises, async functions, and await.",
+    "createdAt": "2026-06-07T08:40:00.000Z"
+  },
+  {
+    "id": "blog008",
+    "title": "React Hooks Explained",
+    "author": "Karan Gupta",
+    "category": "React",
+    "description": "Learn how useState, useEffect, useMemo, and useCallback work in React applications.",
+    "createdAt": "2026-06-08T13:25:00.000Z"
+  },
+  {
+    "id": "blog009",
+    "title": "JWT Authentication in Node.js",
+    "author": "Simran Kaur",
+    "category": "Security",
+    "description": "Build secure authentication using JSON Web Tokens and Express middleware.",
+    "createdAt": "2026-06-09T15:50:00.000Z"
+  },
+  {
+    "id": "blog010",
+    "title": "CSS Flexbox Complete Guide",
+    "author": "Dev Patel",
+    "category": "CSS",
+    "description": "Learn how Flexbox works and how to create flexible responsive layouts.",
+    "createdAt": "2026-06-10T10:05:00.000Z"
+  },
+  {
+    "id": "blog011",
+    "title": "CSS Grid Layout Explained",
+    "author": "Meera Joshi",
+    "category": "CSS",
+    "description": "Master CSS Grid and learn how to build complex responsive page layouts.",
+    "createdAt": "2026-06-11T11:30:00.000Z"
+  },
+  {
+    "id": "blog012",
+    "title": "Node.js Event Loop",
+    "author": "Aditya Kumar",
+    "category": "Node.js",
+    "description": "Understand the Node.js event loop and how asynchronous operations are handled.",
+    "createdAt": "2026-06-12T09:20:00.000Z"
+  },
+  {
+    "id": "blog013",
+    "title": "Redux Toolkit for Beginners",
+    "author": "Isha Verma",
+    "category": "React",
+    "description": "Learn how Redux Toolkit simplifies global state management in React applications.",
+    "createdAt": "2026-06-13T14:45:00.000Z"
+  },
+  {
+    "id": "blog014",
+    "title": "Understanding HTTP Methods",
+    "author": "Manav Singh",
+    "category": "Web Development",
+    "description": "Learn the differences between GET, POST, PUT, PATCH, and DELETE HTTP methods.",
+    "createdAt": "2026-06-14T17:10:00.000Z"
+  },
+  {
+    "id": "blog015",
+    "title": "Introduction to Docker",
+    "author": "Sakshi Gupta",
+    "category": "DevOps",
+    "description": "Learn the basics of Docker containers and how they simplify application deployment.",
+    "createdAt": "2026-06-15T12:35:00.000Z"
+  },
+  {
+    "id": "blog016",
+    "title": "Responsive Web Design",
+    "author": "Arjun Sharma",
+    "category": "Frontend",
+    "description": "Learn techniques for building websites that work well across desktop, tablet, and mobile devices.",
+    "createdAt": "2026-06-16T08:55:00.000Z"
+  },
+  {
+    "id": "blog017",
+    "title": "Mongoose Schema Design",
+    "author": "Nikita Singh",
+    "category": "MongoDB",
+    "description": "Learn how to design MongoDB schemas using Mongoose for Node.js applications.",
+    "createdAt": "2026-06-17T13:40:00.000Z"
+  },
+  {
+    "id": "blog018",
+    "title": "JavaScript Array Methods",
+    "author": "Harsh Vardhan",
+    "category": "JavaScript",
+    "description": "Explore map, filter, reduce, find, some, every, and other useful array methods.",
+    "createdAt": "2026-06-18T10:15:00.000Z"
+  },
+  {
+    "id": "blog019",
+    "title": "Building Forms with React",
+    "author": "Pooja Sharma",
+    "category": "React",
+    "description": "Learn controlled components, form validation, and form submission in React.",
+    "createdAt": "2026-06-19T16:20:00.000Z"
+  },
+  {
+    "id": "blog020",
+    "title": "Understanding Middleware in Express",
+    "author": "Mohit Bansal",
+    "category": "Express",
+    "description": "Learn how Express middleware works and how to build custom middleware.",
+    "createdAt": "2026-06-20T11:05:00.000Z"
+  },
+  {
+    "id": "blog021",
+    "title": "Introduction to REST Architecture",
+    "author": "Riya Kapoor",
+    "category": "API",
+    "description": "Understand REST principles and learn how RESTful APIs are designed.",
+    "createdAt": "2026-06-21T09:35:00.000Z"
+  },
+  {
+    "id": "blog022",
+    "title": "Error Handling in Express",
+    "author": "Yash Agarwal",
+    "category": "Backend",
+    "description": "Learn how to handle synchronous and asynchronous errors in Express applications.",
+    "createdAt": "2026-06-22T14:50:00.000Z"
+  },
+  {
+    "id": "blog023",
+    "title": "React Router Guide",
+    "author": "Tanya Sharma",
+    "category": "React",
+    "description": "Learn how to implement client-side routing and protected routes using React Router.",
+    "createdAt": "2026-06-23T12:25:00.000Z"
+  },
+  {
+    "id": "blog024",
+    "title": "Understanding CORS",
+    "author": "Naveen Kumar",
+    "category": "Web Security",
+    "description": "Learn why CORS exists and how to configure it correctly in backend applications.",
+    "createdAt": "2026-06-24T15:15:00.000Z"
+  },
+  {
+    "id": "blog025",
+    "title": "Environment Variables in Node.js",
+    "author": "Kriti Mehta",
+    "category": "Node.js",
+    "description": "Learn how environment variables protect configuration and sensitive application data.",
+    "createdAt": "2026-06-25T10:40:00.000Z"
+  },
+  {
+    "id": "blog026",
+    "title": "Understanding MVC Architecture",
+    "author": "Sahil Sharma",
+    "category": "Architecture",
+    "description": "Explore the Model View Controller pattern and how it organizes web applications.",
+    "createdAt": "2026-06-26T13:55:00.000Z"
+  },
+  {
+    "id": "blog027",
+    "title": "API Testing with Postman",
+    "author": "Muskan Kaur",
+    "category": "Testing",
+    "description": "Learn how to test REST APIs using Postman collections, environments, and requests.",
+    "createdAt": "2026-06-27T17:30:00.000Z"
+  },
+  {
+    "id": "blog028",
+    "title": "Introduction to SQL",
+    "author": "Abhishek Verma",
+    "category": "Database",
+    "description": "Learn SQL fundamentals including SELECT, INSERT, UPDATE, DELETE, and JOIN operations.",
+    "createdAt": "2026-06-28T08:25:00.000Z"
+  },
+  {
+    "id": "blog029",
+    "title": "SQL vs NoSQL Databases",
+    "author": "Shreya Gupta",
+    "category": "Database",
+    "description": "Compare relational and NoSQL databases and understand when to use each approach.",
+    "createdAt": "2026-06-29T11:45:00.000Z"
+  },
+  {
+    "id": "blog030",
+    "title": "React Performance Optimization",
+    "author": "Akash Sharma",
+    "category": "React",
+    "description": "Learn practical techniques for improving React application performance and rendering efficiency.",
+    "createdAt": "2026-06-30T14:05:00.000Z"
+  },
+  {
+    "id": "blog031",
+    "title": "Understanding Promises",
+    "author": "Nisha Kapoor",
+    "category": "JavaScript",
+    "description": "Learn how JavaScript promises work and how they simplify asynchronous programming.",
+    "createdAt": "2026-07-01T10:50:00.000Z"
+  },
+  {
+    "id": "blog032",
+    "title": "File Uploads with Multer",
+    "author": "Rohit Singh",
+    "category": "Node.js",
+    "description": "Learn how to handle multipart form data and file uploads using Multer and Express.",
+    "createdAt": "2026-07-02T12:15:00.000Z"
+  },
+  {
+    "id": "blog033",
+    "title": "Authentication Middleware",
+    "author": "Komal Sharma",
+    "category": "Security",
+    "description": "Build reusable authentication middleware for protecting Express API routes.",
+    "createdAt": "2026-07-03T09:30:00.000Z"
+  },
+  {
+    "id": "blog034",
+    "title": "Introduction to WebSockets",
+    "author": "Varun Mehta",
+    "category": "Web Development",
+    "description": "Understand real-time communication using WebSockets and common use cases.",
+    "createdAt": "2026-07-04T16:40:00.000Z"
+  },
+  {
+    "id": "blog035",
+    "title": "React Context API",
+    "author": "Simran Sharma",
+    "category": "React",
+    "description": "Learn how the Context API can be used to share state across React components.",
+    "createdAt": "2026-07-05T13:20:00.000Z"
+  },
+  {
+    "id": "blog036",
+    "title": "Clean Code Principles",
+    "author": "Deepak Kumar",
+    "category": "Programming",
+    "description": "Explore practical principles for writing readable, maintainable, and scalable code.",
+    "createdAt": "2026-07-06T11:10:00.000Z"
+  },
+  {
+    "id": "blog037",
+    "title": "Introduction to TypeScript Interfaces",
+    "author": "Ritika Singh",
+    "category": "TypeScript",
+    "description": "Learn how interfaces define object structures and improve type safety in TypeScript.",
+    "createdAt": "2026-07-07T15:35:00.000Z"
+  },
+  {
+    "id": "blog038",
+    "title": "Building Pagination APIs",
+    "author": "Kunal Verma",
+    "category": "Backend",
+    "description": "Learn how to implement efficient pagination for large datasets in REST APIs.",
+    "createdAt": "2026-07-08T10:25:00.000Z"
+  },
+  {
+    "id": "blog039",
+    "title": "Searching and Filtering APIs",
+    "author": "Aditi Sharma",
+    "category": "API",
+    "description": "Implement search, filtering, sorting, and query parameters in REST APIs.",
+    "createdAt": "2026-07-09T14:45:00.000Z"
+  },
+  {
+    "id": "blog040",
+    "title": "Understanding HTTP Status Codes",
+    "author": "Manish Gupta",
+    "category": "Web Development",
+    "description": "Learn the meaning and appropriate usage of common HTTP status codes.",
+    "createdAt": "2026-07-10T09:55:00.000Z"
+  },
+  {
+    "id": "blog041",
+    "title": "Deploying Node.js Applications",
+    "author": "Sneha Kapoor",
+    "category": "Deployment",
+    "description": "Learn the basic steps required to deploy a Node.js and Express application.",
+    "createdAt": "2026-07-11T12:30:00.000Z"
+  },
+  {
+    "id": "blog042",
+    "title": "Building a MERN Stack Application",
+    "author": "Vikas Sharma",
+    "category": "MERN",
+    "description": "Explore how MongoDB, Express, React, and Node.js work together in a full-stack application.",
+    "createdAt": "2026-07-12T16:15:00.000Z"
+  },
+  {
+    "id": "blog043",
+    "title": "Zod Validation in Express",
+    "author": "Pankaj Singh",
+    "category": "Backend",
+    "description": "Learn how to validate request bodies using Zod schemas in Express applications.",
+    "createdAt": "2026-07-13T11:45:00.000Z"
+  },
+  {
+    "id": "blog044",
+    "title": "Using Axios in React",
+    "author": "Ishita Verma",
+    "category": "React",
+    "description": "Learn how to make HTTP requests and manage API responses using Axios in React.",
+    "createdAt": "2026-07-14T13:05:00.000Z"
+  },
+  {
+    "id": "blog045",
+    "title": "MongoDB Aggregation Pipeline",
+    "author": "Tarun Sharma",
+    "category": "MongoDB",
+    "description": "Understand MongoDB aggregation stages and how to process and analyze complex datasets.",
+    "createdAt": "2026-07-15T10:20:00.000Z"
+  },
+  {
+    "id": "blog046",
+    "title": "Understanding Cookies in Web Applications",
+    "author": "Jyoti Mehta",
+    "category": "Web Security",
+    "description": "Learn how cookies work and how HTTP-only cookies can improve authentication security.",
+    "createdAt": "2026-07-16T15:50:00.000Z"
+  },
+  {
+    "id": "blog047",
+    "title": "Building Protected Routes",
+    "author": "Harshit Kumar",
+    "category": "Authentication",
+    "description": "Learn how to protect frontend and backend routes using authentication mechanisms.",
+    "createdAt": "2026-07-17T09:10:00.000Z"
+  },
+  {
+    "id": "blog048",
+    "title": "API Rate Limiting",
+    "author": "Sonia Gupta",
+    "category": "Backend",
+    "description": "Understand rate limiting and how it protects APIs from excessive requests and abuse.",
+    "createdAt": "2026-07-18T14:30:00.000Z"
+  },
+  {
+    "id": "blog049",
+    "title": "Frontend State Management",
+    "author": "Yuvraj Singh",
+    "category": "Frontend",
+    "description": "Compare local state, Context API, Redux Toolkit, and other state management approaches.",
+    "createdAt": "2026-07-19T12:00:00.000Z"
+  },
+  {
+    "id": "blog050",
+    "title": "Building Scalable Web Applications",
+    "author": "Kavya Sharma",
+    "category": "Architecture",
+    "description": "Explore important principles for designing maintainable, scalable, and reliable web applications.",
+    "createdAt": "2026-07-20T17:25:00.000Z"
+  }
+]
